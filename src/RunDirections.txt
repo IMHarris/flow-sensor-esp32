@@ -1,0 +1,36 @@
+Here are the commands to compile and flash the code to the ESP32C3:
+
+  Quick Command (Build + Upload):
+
+  pio run --target upload
+
+  Or Step by Step:
+
+  1. Build only (compile):
+  pio run
+
+  2. Upload to ESP32C3:
+  pio run --target upload
+
+  3. If the wrong port is detected, specify it manually:
+  pio run --target upload --upload-port /dev/cu.usbmodem2101
+
+  Monitor Serial Output:
+
+  After uploading, to see the serial output:
+  cat /dev/cu.usbmodem2101
+  (Press Ctrl+C to stop)
+
+  All-in-One (Build, Upload, Monitor):
+
+  pio run --target upload && cat /dev/cu.usbmodem2101
+
+  Important Notes:
+
+  - Make sure the ESP32C3 is connected via USB to your Mac
+  - Run these commands from your project directory: /Users/ianharris/CLionProjects/flow
+  - If the upload fails with "port busy", make sure no other program (like serial monitor, logic analyzer software, or another terminal) is accessing
+   the port
+
+  That's it! The most common command you'll use is just:
+  pio run --target upload

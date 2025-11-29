@@ -1,0 +1,38 @@
+# PlatformIO
+.pio/
+.vscode/
+.pioenvs/
+.piolibdeps/
+
+# CLion / JetBrains
+.idea/
+cmake-build-*/
+
+# Build artifacts
+*.o
+*.elf
+*.bin
+*.hex
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Editor files
+*~
+*.swp
+*.swo
+
+# Claude
+.claude/
